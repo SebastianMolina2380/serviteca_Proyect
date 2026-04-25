@@ -1,0 +1,15 @@
+<input id="nombre" placeholder="Nombre">
+<p id="error1" class="error"></p>
+
+<button onclick="validar1()">Siguiente</button>
+
+<script>
+function validar1(){
+let n=document.getElementById('nombre').value;
+if(n==""){
+document.getElementById('error1').innerText="Campo obligatorio";
+}else{
+window.location="registro2.html";
+}
+}
+</script>

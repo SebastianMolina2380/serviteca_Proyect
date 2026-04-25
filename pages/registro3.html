@@ -1,0 +1,19 @@
+<select id="servicio">
+<option value="">Seleccione</option>
+<option>Aceite</option>
+</select>
+
+<p id="error3" class="error"></p>
+
+<button onclick="validar3()">Siguiente</button>
+
+<script>
+function validar3(){
+let n=document.getElementById('servicio').value;
+if(n==""){
+document.getElementById('error3').innerText="Seleccione servicio";
+}else{
+window.location="registro4.html";
+}
+}
+</script>
